@@ -1,0 +1,6 @@
+/* Chakra UI handles all theming and layout.
+   Only project-specific overrides live here. */
+
+code {
+  font-family: "Fira Code", "Cascadia Code", ui-monospace, monospace;
+}
